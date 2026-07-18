@@ -33,6 +33,8 @@ const LoginForm = () => {
 
     const response = await fetch('https://apis.ccbp.in/login', options)
     const data = await response.json()
+    console.log(response)
+    console.log(data)
 
     if (response.ok === true) {
       Cookies.set('jwt_token', data.jwt_token, {expires: 30})
